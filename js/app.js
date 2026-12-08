@@ -309,7 +309,7 @@
     document.title = "Shop | Rizalian Esports League";
     main.innerHTML =
       '<div class="wrap"><h1 class="page-title">Shop</h1>' +
-      (R.products.length ? '<div class="grid cols-3" style="padding-bottom:5rem">' + R.products.map(itemCard).join("") + "</div>" : '<p class="empty">No products yet.</p>') + "</div>";
+      (R.products.length ? '<div class="grid shop-grid" style="padding-bottom:5rem">' + R.products.map(itemCard).join("") + "</div>" : '<p class="empty">No products yet.</p>') + "</div>";
   }
 
   function renderProduct() {

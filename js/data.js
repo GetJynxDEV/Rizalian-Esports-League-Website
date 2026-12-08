@@ -160,46 +160,18 @@ window.REL = {
   */
   products: [
     {
-      id: "jersey", name: "REL Jersey", price: 1200,
-      images: ["", "", ""],
-      description: "The official Rizalian Esports League team jersey.",
-      features: ["Full sublimation print", "Breathable fabric", "Custom name and number available"],
+      id: "jersey-v3", name: "Jersey V3", price: 700,
+      images: ["assets/shop/jersey-v3-front.png", "assets/shop/jersey-v3-back.png"],
+      description: "The official Rizalian Esports League jersey, version 3.",
+      features: ["Full sublimation print", "Breathable fabric"],
       sizes: ["S", "M", "L", "XL", "2XL"], form: ""
     },
     {
-      id: "hoodie", name: "REL Hoodie", price: 1500,
-      images: ["", ""],
-      description: "A warm hoodie with the REL mascot on the back.",
-      features: ["Fleece lining", "Front pocket", "Embroidered chest logo"],
-      sizes: ["S", "M", "L", "XL"], form: ""
-    },
-    {
-      id: "tee", name: "REL Shirt", price: 600,
-      images: [""],
-      description: "Everyday cotton shirt with the REL logo.",
-      features: ["100% cotton", "Regular fit"],
-      sizes: ["S", "M", "L", "XL"], form: ""
-    },
-    {
-      id: "mousepad", name: "REL Mousepad", price: 450,
-      images: ["", ""],
-      description: "Large desk mat for mouse and keyboard.",
-      features: ["Stitched edges", "Non-slip rubber base"],
-      sizes: [], form: ""
-    },
-    {
-      id: "lanyard", name: "REL Lanyard", price: 150,
-      images: [""],
-      description: "Printed lanyard for your ID or event pass.",
-      features: ["Double-sided print", "Metal clip"],
-      sizes: [], form: ""
-    },
-    {
-      id: "keychain", name: "REL Keychain", price: 120,
-      images: ["", ""],
-      description: "Acrylic keychain of the REL mascot.",
-      features: ["Double-sided print", "Metal ring"],
-      sizes: [], form: ""
+      id: "jacket-v1", name: "Jacket V1", price: 1500,
+      images: ["assets/shop/jacket-v1-front.png", "assets/shop/jacket-v1-back.png"],
+      description: "The official Rizalian Esports League jacket, version 1.",
+      features: ["Full sublimation print", "Zip front"],
+      sizes: ["S", "M", "L", "XL", "2XL"], form: ""
     }
   ]
 };

@@ -300,3 +300,8 @@ a.feature:hover .btn { background: #fff; }
 .slide .ph span, .feature .ph span { display: none; }
 
 .partners { position: relative; z-index: 1; }
+
+/* Product pictures keep their full shape (jersey and jacket art is wider than tall) */
+.item .photo, .carousel .stage { background: #fff; }
+.shop-grid { display: flex; flex-wrap: wrap; justify-content: center; }
+.shop-grid .item { width: min(360px, 100%); }
