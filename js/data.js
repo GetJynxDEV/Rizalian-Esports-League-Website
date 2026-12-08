@@ -53,30 +53,58 @@ window.REL = {
   */
   games: [
     {
+      id: "mlbb", name: "Mobile Legends", logo: "",
+      teams: [
+        { id: "heavybombers", name: "Heavybombers", logo: "", roster: [] },
+        { id: "apex", name: "Apex", logo: "", roster: [] },
+        { id: "santai", name: "Santai", logo: "", roster: [] },
+        { id: "nagasaki", name: "Nagasaki", logo: "", roster: [] }
+      ]
+    },
+    {
+      id: "wildrift", name: "League of Legends: Wild Rift", logo: "",
+      teams: [
+        { id: "osiris", name: "Osiris", logo: "", roster: [] }
+      ]
+    },
+    {
       id: "valorant", name: "Valorant", logo: "",
       teams: [
-        { id: "blue", name: "REL Blue", logo: "", roster: placeholderRoster(5, 1) },
-        { id: "gold", name: "REL Gold", logo: "", roster: placeholderRoster(5, 1) }
+        {
+          id: "aeternum", name: "Aeternum", logo: "",
+          roster: [
+            { ign: "LexTsuki", name: "Lex D. Paruli", role: "Player", photo: "" },
+            { ign: "Inferno666", name: "Ariola, Christian Yuri V.", role: "Player", photo: "" },
+            { ign: "THE Reymoo", name: "Castro, Ramoncito Rafael V.", role: "Player", photo: "" },
+            { ign: "seichi", name: "Marcelo, Keith Athan", role: "Player", photo: "" },
+            { ign: "Tiffany", name: "Luis Martin T. Buenvenida", role: "Player", photo: "" }
+          ]
+        },
+        {
+          id: "primus", name: "Primus", logo: "",
+          roster: [
+            { ign: "FoxyAkuma", name: "Lopez, Kenji A.", role: "Player", photo: "" },
+            { ign: "GreenHawkMan", name: "Tanyag, Luis Victor S.", role: "Player", photo: "" },
+            { ign: "shinx", name: "Blanquisco, Kurt Paulo, Galdo.", role: "Player", photo: "" },
+            { ign: "paiSENn", name: "Ednilao, Ken", role: "Player", photo: "" },
+            { ign: "drv", name: "GO, Stephen Andrew M.", role: "Player", photo: "" },
+            { ign: "Quantum", name: "Orbeta, Jhon Kurt, De Leon", role: "Player", photo: "" },
+            { ign: "Mylo", name: "Azul, William Lei Shaun C.", role: "Player", photo: "" }
+          ]
+        }
       ]
     },
     {
-      id: "mlbb", name: "Mobile Legends: Bang Bang", logo: "",
+      id: "hok", name: "Honor of Kings", logo: "",
       teams: [
-        { id: "alpha", name: "REL Alpha", logo: "", roster: placeholderRoster(5, 1) },
-        { id: "bravo", name: "REL Bravo", logo: "", roster: placeholderRoster(5, 1) },
-        { id: "charlie", name: "REL Charlie", logo: "", roster: placeholderRoster(5, 1) }
+        { id: "hades", name: "Hades", logo: "", roster: [] }
       ]
     },
     {
-      id: "dota2", name: "Dota 2", logo: "",
+      // No team name: one roster only, so the title opens the roster directly.
+      id: "tekken8", name: "Tekken 8", logo: "",
       teams: [
-        { id: "main", name: "REL Dota 2", logo: "", roster: placeholderRoster(5, 1) }
-      ]
-    },
-    {
-      id: "codm", name: "Call of Duty: Mobile", logo: "",
-      teams: [
-        { id: "main", name: "REL CODM", logo: "", roster: placeholderRoster(5, 1) }
+        { id: "roster", name: "Tekken 8", logo: "", roster: [] }
       ]
     }
   ],
