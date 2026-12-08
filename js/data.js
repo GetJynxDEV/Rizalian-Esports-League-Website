@@ -26,9 +26,8 @@ window.REL = {
     shipping: "",
     contact: "",
     socials: [
-      { name: "Facebook", url: "" },
-      { name: "Instagram", url: "" },
-      { name: "YouTube", url: "" }
+      { name: "Facebook", url: "https://www.facebook.com/RizalianEsportsLeague2022" },
+      { name: "TikTok", url: "https://www.tiktok.com/@r_e_l_esports" }
     ]
   },
 
